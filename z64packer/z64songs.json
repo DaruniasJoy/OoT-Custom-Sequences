@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "game": "A Hat in Time",
     "song": "A City Of Calcite And Adventure (Beta)",
@@ -54740,6 +54740,27 @@
     "hash": "f2f2c3acb22779008e3960f1c42e8c11",
     "uuid": "3d25c6b0-af39-4fc6-aa2b-4a11f80f7c00",
     "creationDate": "2026-11-08T02:47:15.803Z"
+  },
+  {
+    "uuid": "835629cd-4510-42ee-a548-6056917da16d",
+    "creationDate": "2026-11-28T20:09:26.768Z",
+    "game": "The Legend of Zelda: Ocarina of Time",
+    "song": "Open Treasure Chest",
+    "composers": [
+      "Koji Kondo"
+    ],
+    "converters": [
+      "Seba 20 90"
+    ],
+    "lufs": "-17.43",
+    "file": "The Legend of Zelda Ocarina of Time/Open Treasure Chest.ootrs",
+    "type": "fanfare\r",
+    "categories": [
+      "ItemGet",
+      "ItemFanfare",
+      "EventFanfare"
+    ],
+    "preview": "The Legend of Zelda Ocarina of Time/Open Treasure Chest.mp3"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
