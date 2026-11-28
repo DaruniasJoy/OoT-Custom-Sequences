@@ -54766,7 +54766,7 @@
     "uuid": "34c54a9a-ca99-4ebd-8610-d6f686bc8146",
     "creationDate": "2026-11-28T20:13:59.321Z",
     "game": "Sonic & Knuckles Collection",
-    "song": "S&K Collection - Carnival Night Zone Act 2",
+    "song": "Carnival Night Zone Act 2",
     "composers": [
       "SEGA"
     ],
@@ -54774,7 +54774,7 @@
       "Seba 20 90"
     ],
     "lufs": "-15.44",
-    "file": "Sonic & Knuckles Collection/S&K Collection - Carnival Night Zone Act 2.ootrs",
+    "file": "Sonic & Knuckles Collection/Carnival Night Zone Act 2.ootrs",
     "type": "bgm\r",
     "categories": [
       "Market",
@@ -54786,7 +54786,8 @@
       "Overworld"
     ],
     "usesCustomBank": true,
-    "preview": "Sonic & Knuckles Collection/S&K Collection - Carnival Night Zone Act 2.mp3"
+    "preview": "Sonic & Knuckles Collection/Carnival Night Zone Act 2.mp3",
+    "lastUpdateDate": "2026-11-28T20:16:23.153Z"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
