@@ -1,4 +1,4 @@
-[
+﻿[
   {
     "game": "A Hat in Time",
     "song": "A City Of Calcite And Adventure (Beta)",
@@ -54754,13 +54754,18 @@
     ],
     "lufs": "-17.43",
     "file": "The Legend of Zelda Ocarina of Time/Open Treasure Chest.ootrs",
-    "type": "fanfare\r",
+    "type": "fanfare",
     "categories": [
       "ItemGet",
       "ItemFanfare",
       "EventFanfare"
     ],
-    "preview": "The Legend of Zelda Ocarina of Time/Open Treasure Chest.mp3"
+    "preview": "The Legend of Zelda Ocarina of Time/Open Treasure Chest.mp3",
+    "usesCustomBank": false,
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": true,
+    "hash": "1be72a35a00085b447441c7490a6538d"
   },
   {
     "uuid": "34c54a9a-ca99-4ebd-8610-d6f686bc8146",
@@ -54775,7 +54780,7 @@
     ],
     "lufs": "-15.44",
     "file": "Sonic & Knuckles Collection/Carnival Night Zone Act 2.ootrs",
-    "type": "bgm\r",
+    "type": "bgm",
     "categories": [
       "Market",
       "KokiriForest",
@@ -54787,7 +54792,11 @@
     ],
     "usesCustomBank": true,
     "preview": "Sonic & Knuckles Collection/Carnival Night Zone Act 2.mp3",
-    "lastUpdateDate": "2026-11-28T20:16:23.153Z"
+    "lastUpdateDate": "2026-11-28T20:16:23.153Z",
+    "usesCustomSamples": false,
+    "usesFormmask": false,
+    "isCrossGame": false,
+    "hash": "175c8b1f2e6fd0583eed573c609cb6fa"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
