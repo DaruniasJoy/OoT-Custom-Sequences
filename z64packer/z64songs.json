@@ -1,4 +1,4 @@
-﻿[
+[
   {
     "game": "A Hat in Time",
     "song": "A City Of Calcite And Adventure (Beta)",
@@ -54797,6 +54797,33 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "hash": "175c8b1f2e6fd0583eed573c609cb6fa"
+  },
+  {
+    "uuid": "3e1207f5-5951-429e-9f49-7b280c64621c",
+    "creationDate": "2026-12-07T18:26:55.927Z",
+    "game": "Pokémon Colosseum",
+    "song": "Mirror B",
+    "composers": [
+      "Tsukasa Tawada"
+    ],
+    "converters": [
+      "Zeraphyr"
+    ],
+    "notes": "ft. Danondorf",
+    "lufs": "-17.45",
+    "file": "Pokémon Colosseum/Mirror B.ootrs",
+    "type": "bgm\r",
+    "categories": [
+      "Mini-game",
+      "GanondorfBattle",
+      "BossFight",
+      "Fight",
+      "BigFight",
+      "SmallFight"
+    ],
+    "usesCustomBank": true,
+    "usesCustomSamples": true,
+    "preview": "https://youtu.be/8j6YZdb70yo"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
