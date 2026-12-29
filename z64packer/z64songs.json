@@ -54825,5 +54825,33 @@
     "usesCustomSamples": true,
     "preview": "https://youtu.be/8j6YZdb70yo"
   },
+  {
+    "uuid": "0c18f10b-cc5b-499c-8c95-335e619cfc4c",
+    "creationDate": "2026-12-29T04:04:57.232Z",
+    "game": "Stunt Race FX",
+    "song": "Aqua Tunnel",
+    "composers": [
+      "Shinobu Amayake"
+    ],
+    "converters": [
+      "Tolin"
+    ],
+    "lufs": "-18.72",
+    "file": "Stunt Race FX/Aqua Tunnel.ootrs",
+    "type": "bgm\r",
+    "categories": [
+      "HorseRace",
+      "WindmillHut",
+      "Mini-game",
+      "Shop",
+      "Fun",
+      "SalesArea",
+      "Outdoors",
+      "Indoors",
+      "Overworld"
+    ],
+    "usesCustomBank": true,
+    "preview": "Stunt Race FX/Aqua Tunnel.mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
