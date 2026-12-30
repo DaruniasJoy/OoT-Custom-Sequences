@@ -54860,6 +54860,45 @@
     "isCrossGame": false,
     "hash": "d8fd8f461d51e30149bc5e17e28c6985"
   },
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   {
     "uuid": "fcb41a3c-6136-4582-855d-acc9ef0df905",
     "creationDate": "2026-12-30T01:58:26.543Z",
@@ -54888,7 +54927,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Pokémon Ruby, Sapphire & Emerald/Battle! Team Aqua-Magma Grunt.ootrs",
-    "preview": "",
+    "preview": "Pokémon Ruby, Sapphire & Emerald/Battle! Team Aqua-Magma Grunt.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Junichi Masuda"
+    ],
+    "lufs": "-24.35",
     "hash": "7f6cdbc6ce3b429650617a4ca745a000"
   },
   {
@@ -54929,7 +54975,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Golden Sun/Sol Sanctum.ootrs",
-    "preview": "",
+    "preview": "Golden Sun/Sol Sanctum.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Motoi Sakuraba"
+    ],
+    "lufs": "-20.93",
     "hash": "18dd5358951ac36fe6916f5f7f6ede57"
   },
   {
@@ -54961,7 +55014,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Golden Sun/Vale and Vault.ootrs",
-    "preview": "",
+    "preview": "Golden Sun/Vale and Vault.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Motoi Sakuraba"
+    ],
+    "lufs": "-21.39",
     "hash": "c3d38a40e81ee4cb11f64d839ba42eb9"
   },
   {
@@ -54987,7 +55047,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Castlevania Aria of Sorrow/Heart of Fire.ootrs",
-    "preview": "",
+    "preview": "Castlevania Aria of Sorrow/Heart of Fire.mp3",
+    "converters": [
+      "nonea"  
+    ],
+    "composers": [
+      "Michiru Yamane"
+    ],
+    "lufs": "-16.31",
     "hash": "06d9676ed0e30d18e1df3b1fd1e197d8"
   },
   {
@@ -55006,7 +55073,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Link's Crossbow Training/Title Theme.ootrs",
-    "preview": "",
+    "preview": "Link's Crossbow Training/Title Theme.mp3",
+    "converters": [
+      "nonea"  
+    ],
+    "composers": [
+      "Kenta Nagata"
+    ],
+    "lufs": "-16.82",
     "hash": "5158458b1277ad46a372a752a04e9706"
   },
   {
@@ -55042,7 +55116,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Fire Emblem Thracia 776/Adversity.ootrs",
-    "preview": "",
+    "preview": "Fire Emblem Thracia 776/Adversity.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Yuka Tsujiyoko"
+    ],
+    "lufs": "-18.57",
     "hash": "35de688a10bcf3954966838c850d0b58"
   },
   {
@@ -55074,7 +55155,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Fire Emblem Thracia 776/Advance B.ootrs",
-    "preview": "",
+    "preview": "Fire Emblem Thracia 776/Advance B.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Yuka Tsujiyoko"
+    ],
+    "lufs": "-18.66",
     "hash": "9c739e8d35e931e0dd3807651a4ecf69"
   },
   {
@@ -55110,7 +55198,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Final Fantasy IV/Into the Darkness [2].ootrs",
-    "preview": "",
+    "preview": "Final Fantasy IV/Into the Darkness [2].mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Nobuo Uematsu"
+    ],
+    "lufs": "-12.75",
     "hash": "07f2274b92fe715a0ada2a57f376e225"
   },
   {
@@ -55136,7 +55231,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Final Fantasy IV/The Dreadful Fight.ootrs",
-    "preview": "",
+    "preview": "Final Fantasy IV/The Dreadful Fight.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Nobuo Uematsu"
+    ],
+    "lufs": "-15.56",
     "hash": "40f4195e972133151ccb7b29e9d1d7bb"
   },
   {
@@ -55169,7 +55271,14 @@
     "usesFormmask": false,
     "isCrossGame": false,
     "file": "Final Fantasy IV/Tower of Zot.ootrs",
-    "preview": "",
+    "preview": "Final Fantasy IV/Tower of Zot.mp3",
+    "converters": [
+      "syluxridley"  
+    ],
+    "composers": [
+      "Nobuo Uematsu"
+    ],
+    "lufs": "-15.32",
     "hash": "348fa8cbe15a0928e38bc0253394ca37"
   },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
