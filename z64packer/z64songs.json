@@ -55269,5 +55269,39 @@
     "usesCustomBank": true,
     "preview": "Mario Party 3/Good Luck!.mp3"
   },
+  {
+    "uuid": "16b8aad0-7497-4d60-93c5-0b66c05ee6fd",
+    "creationDate": "2027-01-01T21:39:04.937Z",
+    "game": "Five Nights at Freddy's: Security Breach",
+    "song": "Daycare Theme",
+    "composers": [
+      "Allen Simpson"
+    ],
+    "converters": [
+      "Tolin"
+    ],
+    "lufs": "-18.96",
+    "file": "Five Nights at Freddy's Security Breach/Daycare Theme.ootrs",
+    "type": "bgm\r",
+    "categories": [
+      "Market",
+      "CastleCourtyard",
+      "ShootingGallery",
+      "Shop",
+      "PotionShop",
+      "ShadowTemple",
+      "Town",
+      "Fun",
+      "SalesArea",
+      "SpookyDungeon",
+      "Outdoors",
+      "Indoors",
+      "AdultDungeon",
+      "Overworld",
+      "Dungeon"
+    ],
+    "usesCustomBank": true,
+    "preview": "Five Nights at Freddy's Security Breach/Daycare Theme.mp3"
+  },
   "__SENTINEL__: ONLY ADD ENTRIES ABOVE THIS LINE TO PREVENT MERGE CONFLICTS. Oh also, don't delete it please thank you <3"
 ]
